@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="E">
+      <h1>Submit Feedback</h1>
+      <div>
+  <form>
+    <!-- Name Field -->
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="your name" required><br><br>
+
+    <!-- Email Field -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+    
+    <label for="type">Feedback Type:</label><br>
+    <select id="type" name="type">
+      <option value="general">General</option>
+      <option value="bug">Bug Report</option>
+      <option value="suggestion">Suggestion</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <!-- Rating (Radio Buttons) -->
+    <label>Rate Your Experience:</label><br>
+    <input type="radio" id="excellent" name="rating" value="excellent">
+    <label for="excellent">Excellent</label><br>
+    <input type="radio" id="good" name="rating" value="good">
+    <label for="good">Good</label><br>
+    <input type="radio" id="average" name="rating" value="average">
+    <label for="average">Average</label><br>
+    <input type="radio" id="poor" name="rating" value="poor">
+    <label for="poor">Poor</label><br><br>
+
+    <!-- Checkbox -->
+    <input type="checkbox" id="subscribe" name="subscribe">
+    <label for="subscribe">Subscribe to our newsletter</label><br><br>
+
+    <!-- Feedback Message -->
+    <label for="message">Your Feedback:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your feedback here..."></textarea><br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit Feedback</button>
+  </form>
+  </div>
+  
+
+    
+</body>
+</html>
